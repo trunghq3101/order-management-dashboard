@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+e2e
+test-results
+playwright-report
+playwright/.cache
+*.md
+docker-volumes
